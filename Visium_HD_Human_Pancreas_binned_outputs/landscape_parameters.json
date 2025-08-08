@@ -1,0 +1,19 @@
+{
+    "technology": "Visium-HD",
+    "segmentation_approach": [
+        "default"
+    ],
+    "max_pyramid_zoom": 13,
+    "tile_size": 100,
+    "image_info": {
+        "name": "cells",
+        "button_name": "CELLS",
+        "color": [
+            0,
+            0,
+            255
+        ]
+    },
+    "image_format": ".webp",
+    "use_int_index": true
+}
